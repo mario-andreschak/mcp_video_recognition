@@ -23,9 +23,9 @@ test('runtime manifest retains the MCP SDK dependency', async () => {
     devDependencies?: Record<string, string>;
   };
 
-  assert.equal(manifest.dependencies?.['@modelcontextprotocol/server'], '2.0.0');
+  assert.equal(manifest.dependencies?.['@modelcontextprotocol/server'], '2.5.0');
   assert.equal(manifest.dependencies?.['@modelcontextprotocol/sdk'], undefined);
-  assert.equal(manifest.devDependencies?.['@modelcontextprotocol/sdk'], '1.29.0');
+  assert.equal(manifest.devDependencies?.['@modelcontextprotocol/sdk'], '1.32.2');
 });
 
 test('standalone client spawns stdio server and completes a clean handshake at info log level', async () => {
